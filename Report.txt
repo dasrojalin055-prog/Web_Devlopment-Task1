@@ -1,0 +1,37 @@
+Web Development Internship – Task 1 Report
+Project Title
+Modern Responsive Landing Page using HTML5 & CSS3
+Name
+Your Name
+Internship
+Web Development Internship
+Task
+Task 1 – Modern Responsive Landing Page
+Objective
+The objective of this project is to design and develop a modern, responsive landing page using HTML5 and CSS3. The website is designed with a clean layout, attractive colors, responsive design, and user-friendly navigation.
+Tools Used
+Visual Studio Code
+HTML5
+CSS3
+Google Chrome
+GitHub
+Project Features
+Responsive Header with Navigation Menu
+Hero Section with Heading and Call-to-Action Button
+Features Section with Three Feature Cards
+Responsive Design using CSS
+Hover Effects on Navigation Links and Button
+Footer with Copyright Information
+Technologies Used
+HTML5
+CSS3
+Project Structure
+index.html
+style.css
+README.md
+Screenshot.png
+Output
+The landing page was successfully created and tested in the browser. It includes a modern user interface with a responsive layout that works on different screen sizes.
+
+Conclusion
+This project helped me understand the basics of HTML5, CSS3, responsive web design, and webpage layout. I learned how to create a professional landing page using semantic HTML and modern CSS techniques.
